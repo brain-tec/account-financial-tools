@@ -27,3 +27,5 @@ repo_website: https://github.com/OCA/account-financial-tools
 use_pyproject_toml: true
 use_ruff: true
 
+
+#copier updated
